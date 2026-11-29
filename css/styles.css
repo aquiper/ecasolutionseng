@@ -582,6 +582,10 @@ a.card:hover .card-link { color: var(--brass-2); }
   height: 100%;
   object-fit: cover;
 }
+.case-card .cooling-diagram img {
+  object-fit: contain;
+  background: var(--cream);
+}
 .case-card .caption { margin-top: 0.45rem; }
 .case-card dl { margin: 1.15rem 0; }
 .case-card .text-link { margin-top: auto; align-self: flex-start; }
@@ -1105,6 +1109,7 @@ sub { font-size: 0.72em; }
 }
 
 @media (max-width: 999px) {
+  .case-card .cooling-diagram { aspect-ratio: 1291 / 1072; }
   .principal-intro { grid-template-columns: 4.5rem minmax(0, 1fr); gap: 0.75rem 1rem; align-items: start; }
   .principal-intro > div { display: contents; }
   .principal-photo { width: 4.5rem; grid-row: 1 / 3; }
