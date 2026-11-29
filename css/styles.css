@@ -482,6 +482,14 @@ a.note-card:hover {
   color: var(--muted);
   flex: 1;
 }
+.card-list {
+  margin: 0.55rem 0 0;
+  padding: 0 0 0 1.1rem;
+  color: var(--muted);
+  font-size: inherit;
+  line-height: inherit;
+}
+.card-list li { margin: 0.28rem 0; }
 .card-link {
   font-size: 0.78rem;
   font-weight: 700;
