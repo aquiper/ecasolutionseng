@@ -16,18 +16,25 @@
   <meta name="description" content="Houston-area materials, integrity, and welding engineering for oil, gas, CCUS, ammonia, and hydrogen. Fitness-for-service, mill qualification, and corrosion analysis.">
   <meta name="theme-color" content="#0A1628">
   <link rel="canonical" href="https://ecasolutionseng.com/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://ecasolutionseng.com/sitemap.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EC&amp;A Solutions Eng LLC">
   <meta property="og:title" content="EC&amp;A Solutions Eng LLC — Advanced engineering services">
   <meta property="og:description" content="Houston-area materials, integrity, and welding engineering for oil, gas, CCUS, ammonia, and hydrogen. Fitness-for-service, mill qualification, and corrosion analysis.">
   <meta property="og:url" content="https://ecasolutionseng.com/">
   <meta property="og:image" content="https://ecasolutionseng.com/assets/subsea.jpg">
+  <meta property="og:image:alt" content="Subsea pipeline and manifold CAD visualization for an offshore production system">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="719">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="EC&amp;A Solutions Eng LLC — Advanced engineering services">
   <meta name="twitter:description" content="Houston-area materials, integrity, and welding engineering for oil, gas, CCUS, ammonia, and hydrogen. Fitness-for-service, mill qualification, and corrosion analysis.">
+  <meta name="twitter:image" content="https://ecasolutionseng.com/assets/subsea.jpg">
+  <meta name="twitter:image:alt" content="Subsea pipeline and manifold CAD visualization for an offshore production system">
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,14 +45,33 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": ["Organization", "ProfessionalService"],
       "@id": "https://ecasolutionseng.com/#organization",
       "name": "EC&A Solutions Eng LLC",
       "url": "https://ecasolutionseng.com/",
-      "logo": "https://ecasolutionseng.com/assets/logo.png",
-      "email": "aquiles.perez@ecasolutionseng.com",
-      "telephone": "+1-561-503-6909",
-      "areaServed": "Houston, Texas area",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ecasolutionseng.com/assets/logo.png",
+        "width": 653,
+        "height": 404
+      },
+      "image": "https://ecasolutionseng.com/assets/logo.png",
+      "email": "help@ecasolutionseng.com",
+      "foundingDate": "2015",
+      "areaServed": [
+        { "@type": "City", "name": "Houston" },
+        { "@type": "State", "name": "Texas" },
+        { "@type": "Country", "name": "United States" }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "help@ecasolutionseng.com",
+        "url": "https://ecasolutionseng.com/contact.html"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/aquilesperez/"
+      ],
       "employee": {
         "@id": "https://ecasolutionseng.com/about.html#principal"
       }
@@ -292,8 +318,7 @@
       <div class="footer-col">
         <h2>Contact</h2>
         <ul>
-          <li><a href="mailto:aquiles.perez@ecasolutionseng.com">aquiles.perez@ecasolutionseng.com</a></li>
-          <li><a href="tel:5615036909">(561) 503-6909</a></li>
+          <li><a href="mailto:help@ecasolutionseng.com">help@ecasolutionseng.com</a></li>
           <li><a href="https://www.linkedin.com/in/aquilesperez/" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
           <li>Houston, Texas area</li>
         </ul>

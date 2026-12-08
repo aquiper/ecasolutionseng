@@ -19,7 +19,7 @@ From this directory, run `python3 -m http.server 8766 --bind 127.0.0.1`, then op
 
 ## Contact behavior
 
-The form posts to the existing FormSubmit recipient and returns to `https://ecasolutionseng.com/thank-you.html`. It works without JavaScript; JavaScript adds an editable topic for the five allowlisted tool links. End-to-end delivery depends on the existing FormSubmit activation and must be checked with an authorized live inquiry after deployment. Local validation must not send test messages to the production recipient.
+The form posts to `https://formsubmit.co/help@ecasolutionseng.com` and returns to `https://ecasolutionseng.com/thank-you.html`. It works without JavaScript; JavaScript adds an editable topic for the five allowlisted tool links. End-to-end delivery depends on the existing FormSubmit activation and must be checked with an authorized live inquiry after deployment. Local validation must not send test messages to the production recipient.
 
 ## Review and publishing
 
