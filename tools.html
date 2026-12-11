@@ -38,14 +38,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-  <link rel="stylesheet" href="css/styles.css?v=20261129a">
+  <link rel="stylesheet" href="css/styles.css?v=20261211a">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html">
-        <img src="assets/logo.png" width="116" height="72" alt="EC&amp;A Solutions Eng LLC">
+        <img src="assets/logo-header.png" srcset="assets/logo-header.png 1x, assets/logo-header@2x.png 2x" width="116" height="72" alt="EC&amp;A Solutions Eng LLC">
         <span class="brand-text" aria-hidden="true">
           <span class="brand-name">EC&amp;A</span>
           <span class="brand-sub">Solutions Eng LLC</span>
@@ -87,6 +87,9 @@
           <p>The MIC Risk Evaluator brings together water chemistry, operating conditions, materials, and evidence of possible microbial activity to support an assessment of microbiologically influenced corrosion.</p>
           <p><strong>Project use:</strong> Assess MIC risk for the pipeline or facility under review using the available operating and materials information.</p>
           <p>A client web application with login access. Demonstrations are available during an engagement.</p>
+          <p><strong>Inputs evaluated:</strong> Water chemistry, operating conditions, materials, and evidence of possible microbial activity.</p>
+          <p><strong>Engineering output:</strong> An MIC risk ranking for the line or facility, with the factors that drive it.</p>
+          <p><strong>Limitations:</strong> A screening result. It does not replace microbiological testing, inspection, or a corrosion assessment.</p>
           <p>
             <a class="btn btn-navy" href="contact.html?tool=mic">Request access</a>
           </p>
@@ -98,6 +101,9 @@
           <p>The HIC FFS Tool connects hydrogen-induced cracking results from test coupons to a pipe fitness-for-service assessment. It uses the EFC 16 / API 579 / BS 7910 framework, including the Fu &amp; Fang fracture-mechanics criterion.</p>
           <p><strong>Project use:</strong> Evaluate an individual flaw or a population of flaws and examine reliability through Monte Carlo analysis, which samples a range of input values.</p>
           <p>A client dashboard for sour-service and HIC assessments. Access is issued with the engagement.</p>
+          <p><strong>Inputs evaluated:</strong> HIC test results from coupons, pipe geometry and material properties, and the flaw or flaw population to assess.</p>
+          <p><strong>Engineering output:</strong> A fitness-for-service result for an individual flaw or a flaw population, with a Monte Carlo reliability estimate.</p>
+          <p><strong>Limitations:</strong> The result depends on how well the coupons represent the pipe. Project acceptance criteria still govern.</p>
           <p>
             <a class="btn btn-navy" href="contact.html?tool=hic">Request access</a>
           </p>
@@ -109,6 +115,9 @@
           <p>The predictor estimates heat-affected zone (HAZ) toughness from steel chemistry to support early review of materials and welding procedures.</p>
           <p><strong>Project use:</strong> Screen chemistry-dependent toughness estimates before finalizing a welding procedure or accepting a mill heat.</p>
           <p>It is a decision-support estimate, not a substitute for qualification testing or production impact tests. Access is provided to clients.</p>
+          <p><strong>Inputs evaluated:</strong> Steel chemistry.</p>
+          <p><strong>Engineering output:</strong> An estimate of heat-affected zone toughness for early screening of a mill heat or welding procedure.</p>
+          <p><strong>Limitations:</strong> An estimate only. Qualification testing and production impact tests remain the basis for acceptance.</p>
           <p>
             <a class="btn btn-navy" href="contact.html?tool=haz">Request access</a>
           </p>
@@ -120,6 +129,9 @@
           <p>A Level 2 fitness-for-service and engineering critical assessment tool using BS 7910 and API 579 Part 9.</p>
           <p><strong>Project use:</strong> Review a failure assessment diagram (FAD), a probabilistic assessment, and a Level 3 tearing screen to support a documented evaluation of a flaw.</p>
           <p>A client dashboard for fracture and fitness-for-service work. Access is issued with the engagement.</p>
+          <p><strong>Inputs evaluated:</strong> Flaw dimensions and location, component geometry, tensile properties, fracture toughness, and applied and residual stresses.</p>
+          <p><strong>Engineering output:</strong> A failure assessment diagram with the assessment points, a probabilistic result, and a Level 3 tearing screen.</p>
+          <p><strong>Limitations:</strong> The Level 3 tearing screen indicates whether a full tearing assessment is warranted. It is not a full Level 3 assessment.</p>
           <p>
             <a class="btn btn-navy" href="contact.html?tool=eca">Request access</a>
           </p>
@@ -131,6 +143,9 @@
           <p>A tool for dense-phase CO<sub>2</sub> pipeline materials and integrity assessments using DNV-RP-F104 and incorporating a pre-commissioning MIC corrosion allowance.</p>
           <p><strong>Project use:</strong> Evaluate wall thickness and grade alongside fracture-control and decompression considerations for CCUS transport.</p>
           <p>A client desktop tool. Access is issued with the engagement.</p>
+          <p><strong>Inputs evaluated:</strong> Pipe diameter, wall thickness, and grade; operating pressure and temperature; and CO<sub>2</sub> stream composition.</p>
+          <p><strong>Engineering output:</strong> Wall thickness and grade checks, fracture-control and decompression considerations, and a pre-commissioning MIC corrosion allowance.</p>
+          <p><strong>Limitations:</strong> A design-stage tool. Final design follows the project code of record and project-specific toughness and test data.</p>
           <p>
             <a class="btn btn-navy" href="contact.html?tool=co2">Request access</a>
           </p>
@@ -155,6 +170,7 @@
       <div class="footer-col">
         <h2>Pages</h2>
         <ul>
+          <li><a href="about.html">About</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="tools.html">Tools</a></li>
           <li><a href="insights.html">Insights</a></li>
@@ -166,6 +182,6 @@
       <p class="footer-legal">&copy; 2026 EC&amp;A Solutions Eng LLC. Houston, Texas.</p>
     </div>
   </footer>
-  <script src="js/main.js?v=20261001a"></script>
+  <script src="js/main.js?v=20261211a"></script>
 </body>
 </html>
