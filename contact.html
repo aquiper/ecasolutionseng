@@ -38,14 +38,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-  <link rel="stylesheet" href="css/styles.css?v=20261129a">
+  <link rel="stylesheet" href="css/styles.css?v=20261211a">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html">
-        <img src="assets/logo.png" width="116" height="72" alt="EC&amp;A Solutions Eng LLC">
+        <img src="assets/logo-header.png" srcset="assets/logo-header.png 1x, assets/logo-header@2x.png 2x" width="116" height="72" alt="EC&amp;A Solutions Eng LLC">
         <span class="brand-text" aria-hidden="true">
           <span class="brand-name">EC&amp;A</span>
           <span class="brand-sub">Solutions Eng LLC</span>
@@ -104,6 +104,7 @@
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
             <input type="hidden" name="_next" value="https://ecasolutionseng.com/thank-you.html">
+            <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
             <p class="form-note">Name, email, and project brief are required. All other fields are optional.</p>
             <label for="name">Name (required)
               <input id="name" name="name" type="text" autocomplete="name" required>
@@ -117,7 +118,7 @@
             <label for="inquiry-topic">Service or tool (optional)
               <input id="inquiry-topic" name="service_or_tool" type="text" maxlength="120" placeholder="e.g., corrosion assessment or MIC Risk Evaluator" aria-describedby="topic-help">
             </label>
-            <p class="form-note" id="topic-help">You can edit this field if a tool has been selected.</p>
+            <p class="form-note" id="topic-help">You can edit this field if a service or tool has been selected.</p>
             <label for="message">Project brief (required)
               <textarea id="message" name="message" required rows="6" aria-describedby="message-help" placeholder="Component or system:&#10;Operating conditions:&#10;Decision needed:"></textarea>
             </label>
@@ -125,8 +126,9 @@
             <label for="deadline">Target date or deadline (optional)
               <input id="deadline" name="deadline" type="text" placeholder="e.g., before the November shutdown or still flexible">
             </label>
+            <p class="form-note" id="confidential-note">Please provide a non-confidential description of your project. Supporting technical documents and confidential information can be exchanged after the initial discussion and agreement on appropriate arrangements.</p>
             <button class="btn btn-navy" type="submit">Request a consult</button>
-            <p class="form-note">The form uses FormSubmit to forward your brief to <a href="mailto:help@ecasolutionseng.com">help@ecasolutionseng.com</a>.</p>
+            <p class="form-note">Privacy: the form uses FormSubmit, a third-party form service, to forward what you enter by email to <a href="mailto:help@ecasolutionseng.com">help@ecasolutionseng.com</a>. It is used to reply to your inquiry and is not added to a mailing list. Site analytics record page visits, not form contents.</p>
           </form>
         </div>
       </div>
@@ -149,6 +151,7 @@
       <div class="footer-col">
         <h2>Pages</h2>
         <ul>
+          <li><a href="about.html">About</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="tools.html">Tools</a></li>
           <li><a href="insights.html">Insights</a></li>
@@ -160,6 +163,6 @@
       <p class="footer-legal">&copy; 2026 EC&amp;A Solutions Eng LLC. Houston, Texas.</p>
     </div>
   </footer>
-  <script src="js/main.js?v=20261001a"></script>
+  <script src="js/main.js?v=20261211a"></script>
 </body>
 </html>

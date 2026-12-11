@@ -38,14 +38,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-  <link rel="stylesheet" href="css/styles.css?v=20261129a">
+  <link rel="stylesheet" href="css/styles.css?v=20261211a">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html">
-        <img src="assets/logo.png" width="116" height="72" alt="EC&amp;A Solutions Eng LLC">
+        <img src="assets/logo-header.png" srcset="assets/logo-header.png 1x, assets/logo-header@2x.png 2x" width="116" height="72" alt="EC&amp;A Solutions Eng LLC">
         <span class="brand-text" aria-hidden="true">
           <span class="brand-name">EC&amp;A</span>
           <span class="brand-sub">Solutions Eng LLC</span>
@@ -75,7 +75,7 @@
       <div class="wrap">
         <p class="eyebrow">Services</p>
         <h1>Integrity, fracture, materials, welding, and inspection.</h1>
-        <p class="lede">Codes of record include ASME BPVC, ASTM, NACE, DNV, and API. Work covers onshore and offshore systems.</p>
+        <p class="lede">Codes of record include ASME BPVC, ASTM, NACE (AMPP), DNV, and API. Work covers onshore and offshore systems.</p>
         <nav class="offer-nav" aria-label="Service groups">
           <a href="#integrity">Integrity &amp; corrosion</a>
           <a href="#fracture">Fracture &amp; FFS</a>
@@ -103,22 +103,16 @@
           </ul>
           <aside class="offer-aside">
             <p>A specialized example is galvanic CP and bimetallic isolation for flood-gate hardware, work performed in the FloodBreak context.</p>
-            <p>Diagrams from assessments stay in the report. The figures below are that kind of work, without job labels on them.</p>
+            <p>Diagrams from assessments stay in the report. The figure below is that kind of work, without job labels on them.</p>
             <p><a href="services/integrity.html">Pipeline corrosion assessment</a></p>
-            <a class="btn btn-primary" href="contact.html">Request a consult</a>
+            <a class="btn btn-primary" href="contact.html?service=integrity">Request a consult</a>
           </aside>
         </div>
         <figure style="margin:1.75rem 0 0">
           <div class="media-frame">
-            <img width="1600" height="1154" loading="lazy" decoding="async" src="assets/jumper-elbow-phases.png" alt="Oil, water, and gas layers through a 90-degree jumper elbow">
+            <picture><source type="image/webp" srcset="assets/jumper-elbow-phases.webp"><img width="1600" height="1154" loading="lazy" decoding="async" src="assets/jumper-elbow-phases.png" alt="Oil, water, and gas layers through a 90-degree jumper elbow"></picture>
           </div>
           <figcaption class="caption">Oil, water, and gas through a 90-degree jumper elbow.</figcaption>
-        </figure>
-        <figure style="margin:1.75rem 0 0">
-          <div class="media-frame">
-            <img width="1600" height="719" loading="lazy" decoding="async" src="assets/invert-corrosion.png" alt="Water on the pipe invert and the wall-loss that follows">
-          </div>
-          <figcaption class="caption">Water on the invert, and the wall-loss that follows.</figcaption>
         </figure>
       </div>
     </article>
@@ -126,18 +120,19 @@
     <article class="offer" id="fracture">
       <div class="offer-inner">
         <h2>Fracture mechanics &amp; fitness-for-service</h2>
-        <p class="lede">Fitness-for-service starts from the indication. Wall-loss, surface-breaking flaws, and fracture propagation — including porosity in pressure-containing welded assemblies — are assessed so an operator can decide whether to run, repair, or replace, with a defensible technical basis.</p>
+        <p class="lede">Fitness-for-service starts from the indication. Wall-loss, surface-breaking flaws, porosity in pressure-containing welded assemblies, and fracture propagation are assessed so an operator can decide whether to run, repair, or replace, with a defensible technical basis.</p>
         <div class="offer-body">
           <ul>
             <li>FFS of wall-loss and surface indications</li>
-            <li>Fracture propagation assessments, including porosity</li>
-            <li>Pressure-containing welded assemblies</li>
+            <li>Fracture propagation assessments</li>
+            <li>Porosity and other weld flaws in pressure-containing welded assemblies</li>
             <li>Assessments to API 579 and BS 7910</li>
-            <li>Remaining-life arguments that can be reviewed by integrity, operations, and regulators</li>
+            <li>Remaining-life assessments that can be reviewed by integrity, operations, and regulators</li>
           </ul>
           <aside class="offer-aside">
             <p>The deliverable is an assessment against the code of record, with the assumptions stated and the recommendation usable in the field.</p>
-            <a class="btn btn-primary" href="contact.html">Request a consult</a>
+            <p><a href="services/fracture.html">Fracture mechanics and fitness-for-service</a></p>
+            <a class="btn btn-primary" href="contact.html?service=ffs">Request a consult</a>
           </aside>
         </div>
         <figure style="margin:1.75rem 0 0">
@@ -152,10 +147,10 @@
     <article class="offer" id="materials">
       <div class="offer-inner">
         <h2>Materials selection &amp; mill qualification</h2>
-        <p class="lede">Material selection for sweet and sour service — pipelines, forgings, valves, induction bends, and nonmetallics — tied to specifications that mills and fabricators can actually purchase against. Qualification follows the pipe onto the mill floor and through the data book.</p>
+        <p class="lede">Material selection for sweet and sour service — pipelines, forgings, valves, induction bends, and non-metallics — tied to specifications that mills and fabricators can actually purchase against. Qualification follows the pipe onto the mill floor and through the data book.</p>
         <div class="offer-body">
           <ul>
-            <li>Material selection for sweet and sour service: line pipe, forgings, valves, induction bends, and nonmetallics</li>
+            <li>Material selection for sweet and sour service: line pipe, forgings, valves, induction bends, and non-metallics</li>
             <li>Project-tailored specifications for particular requirements: offshore and onshore, high H<sub>2</sub>S, CO<sub>2</sub>, dense-phase CO<sub>2</sub>, H<sub>2</sub>, ammonia, and chloride, for line pipe, components, forgings, induction bends, and non-metallics</li>
             <li>Mill qualification worldwide: SAWH, LSAW, JCOE, three-roll bend, UOE, and HFERW</li>
             <li>Statistical assessment of mechanical, chemical, and dimensional properties of pipes, plates, and coils</li>
@@ -163,9 +158,9 @@
             <li>Personnel and laboratory / NDE system evaluation</li>
           </ul>
           <aside class="offer-aside">
-            <p>Mill work is about whether the heat, the forming route, and the test system will produce the pipe the specification claimed — before it is in the ditch or on the barge.</p>
+            <p>Mill work is about whether the heat, the forming route, and the test system will produce pipe that meets the project specification — before it is in the ditch or on the barge.</p>
             <p><a href="services/materials.html">Mill qualification for LSAW and line pipe</a></p>
-            <a class="btn btn-primary" href="contact.html">Request a consult</a>
+            <a class="btn btn-primary" href="contact.html?service=materials">Request a consult</a>
           </aside>
         </div>
         <figure style="margin:1.75rem 0 0">
@@ -190,12 +185,12 @@
           </ul>
           <aside class="offer-aside">
             <p>The predictor is a client tool for screening chemistry against HAZ toughness before a procedure is locked. It does not replace qualification testing.</p>
-            <a class="btn btn-primary" href="contact.html">Request a consult</a>
+            <a class="btn btn-primary" href="contact.html?service=welding">Request a consult</a>
           </aside>
         </div>
         <figure style="margin:1.75rem 0 0">
           <div class="media-frame">
-            <img width="2000" height="1500" loading="lazy" decoding="async" src="assets/pipe-shop-weld.jpg" alt="Pipe fabrication welding in a shop">
+            <img width="1600" height="1200" loading="lazy" decoding="async" src="assets/pipe-shop-weld.jpg?v=20261211" alt="Pipe fabrication welding in a shop">
           </div>
           <figcaption class="caption">Pipe fabrication welding.</figcaption>
         </figure>
@@ -212,14 +207,14 @@
             <li>NDE system evaluation for pipelines and pressure-containing components</li>
             <li>Review of fabrication quality, mechanical testing equipment, and inspection personnel</li>
             <li>Inspection of critical welds, fittings, and assemblies in support of FFS, HIC, or mill qualification</li>
-            <li>Findings written to the same codes used on the engineering work: ASME, ASTM, NACE, DNV, and API</li>
+            <li>Findings written to the same codes used on the engineering work: ASME, ASTM, NACE (AMPP), DNV, and API</li>
           </ul>
           <aside class="offer-aside">
             <p>The point is a decision on a critical component. Inspection is scoped with the materials and FFS work so the report can be used.</p>
-            <a class="btn btn-primary" href="contact.html">Request a consult</a>
+            <a class="btn btn-primary" href="contact.html?service=inspection">Request a consult</a>
           </aside>
         </div>
-        <p class="codes"><strong>Codes of record.</strong> ASME Boiler and Pressure Vessel Code, ASTM, NACE, DNV, and API — applied as specified by the project.</p>
+        <p class="codes"><strong>Codes of record.</strong> ASME Boiler and Pressure Vessel Code, ASTM, NACE (AMPP), DNV, and API — applied as specified by the project.</p>
       </div>
     </article>
   </main>
@@ -240,6 +235,7 @@
       <div class="footer-col">
         <h2>Pages</h2>
         <ul>
+          <li><a href="about.html">About</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="tools.html">Tools</a></li>
           <li><a href="insights.html">Insights</a></li>
@@ -251,6 +247,6 @@
       <p class="footer-legal">&copy; 2026 EC&amp;A Solutions Eng LLC. Houston, Texas.</p>
     </div>
   </footer>
-  <script src="js/main.js?v=20261001a"></script>
+  <script src="js/main.js?v=20261211a"></script>
 </body>
 </html>
