@@ -1,4 +1,4 @@
-# EC&A Solutions Eng LLC website
+# EC&A Solutions Eng., LLC website
 
 Static HTML, CSS, and JavaScript for [ecasolutionseng.com](https://ecasolutionseng.com), hosted by GitHub Pages from `main`. No build step is required. Preserve `CNAME` and the existing domain configuration.
 
