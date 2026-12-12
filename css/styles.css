@@ -1172,3 +1172,32 @@ sub { font-size: 0.72em; }
 .video-facade:hover .video-play,
 .video-facade:focus-visible .video-play { background: var(--navy); }
 .video-facade:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
+
+/* Tool screen views (homepage showcase and tools page) */
+.tool-showcase {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+.tool-showcase > * { min-width: 0; }
+.tool-feature {
+  background: var(--navy-2);
+  border: 1px solid var(--brass-dim);
+  color: var(--paper);
+  display: flex;
+  flex-direction: column;
+}
+.tool-feature-body { padding: 1.5rem; display: flex; flex-direction: column; align-items: flex-start; flex: 1; }
+.tool-feature-body h3 { color: var(--brass); }
+.tool-feature-body p { color: rgba(244, 241, 234, 0.85); margin: 0 0 1.25rem; flex: 1; }
+.tool-shot { margin: 0; }
+.tool-shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; background: #fff; }
+.tool-feature .tool-shot { border-bottom: 1px solid var(--brass-dim); }
+.tool-note { color: rgba(244, 241, 234, 0.75); font-size: 0.95rem; margin: 0 0 1.5rem; }
+.tool-shot-detail { max-width: 760px; margin: 0 0 1.25rem; }
+.tool-shot-detail img { border: 1px solid var(--line); }
+.tool-shot-detail figcaption { font-size: 0.9rem; color: var(--ink); opacity: 0.75; margin-top: 0.4rem; }
+@media (min-width: 760px) {
+  .tool-showcase { grid-template-columns: 1fr 1fr; }
+}
