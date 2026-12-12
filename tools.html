@@ -13,13 +13,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tools — EC&amp;A Solutions Eng., LLC</title>
-  <meta name="description" content="Client tools from EC&A: MIC, HIC FFS, HAZ toughness, ECA / FAD, and dense-phase CO2 wall-thickness tools, issued for project use.">
+  <meta name="description" content="Client engineering tools from EC&amp;A: MIC risk screening, HIC assessment, HAZ toughness screening, ECA / FAD fracture analysis, and dense-phase CO2 pipeline evaluation.">
   <meta name="theme-color" content="#0A1628">
   <link rel="canonical" href="https://ecasolutionseng.com/tools.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EC&amp;A Solutions Eng., LLC">
   <meta property="og:title" content="Tools — EC&amp;A Solutions Eng., LLC">
-  <meta property="og:description" content="Client tools from EC&A: MIC, HIC FFS, HAZ toughness, ECA / FAD, and dense-phase CO2 wall-thickness tools, issued for project use.">
+  <meta property="og:description" content="Client engineering tools from EC&amp;A: MIC risk screening, HIC assessment, HAZ toughness screening, ECA / FAD fracture analysis, and dense-phase CO2 pipeline evaluation.">
   <meta property="og:url" content="https://ecasolutionseng.com/tools.html">
   <meta property="og:image" content="https://ecasolutionseng.com/assets/subsea.jpg">
   <meta property="og:image:alt" content="Subsea pipeline and manifold CAD visualization for an offshore production system">
@@ -28,7 +28,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Tools — EC&amp;A Solutions Eng., LLC">
-  <meta name="twitter:description" content="Client tools from EC&A: MIC, HIC FFS, HAZ toughness, ECA / FAD, and dense-phase CO2 wall-thickness tools, issued for project use.">
+  <meta name="twitter:description" content="Client engineering tools from EC&amp;A: MIC risk screening, HIC assessment, HAZ toughness screening, ECA / FAD fracture analysis, and dense-phase CO2 pipeline evaluation.">
   <meta name="twitter:image" content="https://ecasolutionseng.com/assets/subsea.jpg">
   <meta name="twitter:image:alt" content="Subsea pipeline and manifold CAD visualization for an offshore production system">
   <link rel="icon" href="assets/favicon.ico" sizes="any">
@@ -89,7 +89,7 @@
           <p>A client web application with login access. Demonstrations are available during an engagement.</p>
           <p><strong>Inputs evaluated:</strong> Water chemistry, operating conditions, materials, and evidence of possible microbial activity.</p>
           <p><strong>Engineering output:</strong> An MIC risk ranking for the line or facility, with the factors that drive it.</p>
-          <p><strong>Limitations:</strong> A screening result. It does not replace microbiological testing, inspection, or a corrosion assessment.</p>
+          <p><strong>Limitations:</strong> A susceptibility screening result. Confirming active MIC requires microbiological data, damage characterization, and a corrosion assessment.</p>
           <p>
             <a class="btn btn-navy" href="contact.html?tool=mic">Request access</a>
           </p>
@@ -99,11 +99,11 @@
           <p class="tool-meta">Client application</p>
           <h2>HIC FFS Tool</h2>
           <p>The HIC FFS Tool connects hydrogen-induced cracking results from test coupons to a pipe fitness-for-service assessment. It uses the EFC 16 / API 579 / BS 7910 framework, including the Fu &amp; Fang fracture-mechanics criterion.</p>
-          <p><strong>Project use:</strong> Evaluate an individual flaw or a population of flaws and examine reliability through Monte Carlo analysis, which samples a range of input values.</p>
+          <p><strong>Project use:</strong> Evaluate an individual flaw or a flaw population and propagate input uncertainties using Monte Carlo simulation.</p>
           <p>A client dashboard for sour-service and HIC assessments. Access is issued with the engagement.</p>
           <p><strong>Inputs evaluated:</strong> HIC test results from coupons, pipe geometry and material properties, and the flaw or flaw population to assess.</p>
-          <p><strong>Engineering output:</strong> A fitness-for-service result for an individual flaw or a flaw population, with a Monte Carlo reliability estimate.</p>
-          <p><strong>Limitations:</strong> The result depends on how well the coupons represent the pipe. Project acceptance criteria still govern.</p>
+          <p><strong>Engineering output:</strong> Fitness-for-service results for an individual flaw or a flaw population, with probabilistic estimates based on the specified input distributions and assessment criteria.</p>
+          <p><strong>Limitations:</strong> Coupon cracking results from accelerated laboratory charging do not by themselves establish in-service flaw sizes or pipe fitness-for-service. Results depend on how well the coupons represent the pipe, the assumed damage morphology, loading, and project acceptance criteria. Probabilistic results are conditional on the assumed input distributions and assessment model.</p>
           <p>
             <a class="btn btn-navy" href="contact.html?tool=hic">Request access</a>
           </p>
@@ -112,12 +112,12 @@
         <article class="tool-card" id="haz">
           <p class="tool-meta">Client application</p>
           <h2>Steel Chemistry / HAZ Toughness Predictor</h2>
-          <p>The predictor estimates heat-affected zone (HAZ) toughness from steel chemistry to support early review of materials and welding procedures.</p>
-          <p><strong>Project use:</strong> Screen chemistry-dependent toughness estimates before finalizing a welding procedure or accepting a mill heat.</p>
+          <p>The predictor screens potential heat-affected-zone (HAZ) toughness behavior from steel composition to support early materials and welding review.</p>
+          <p><strong>Project use:</strong> Screen candidate steel chemistries during specification development, mill bid review, or preliminary welding procedure planning.</p>
           <p>It is a decision-support estimate, not a substitute for qualification testing or production impact tests. Access is provided to clients.</p>
           <p><strong>Inputs evaluated:</strong> Steel chemistry.</p>
-          <p><strong>Engineering output:</strong> An estimate of heat-affected zone toughness for early screening of a mill heat or welding procedure.</p>
-          <p><strong>Limitations:</strong> An estimate only. Qualification testing and production impact tests remain the basis for acceptance.</p>
+          <p><strong>Engineering output:</strong> A chemistry-based screening estimate of potential HAZ toughness behavior.</p>
+          <p><strong>Limitations:</strong> A screening estimate valid only within its calibration range. Actual HAZ toughness also depends on microstructure, welding thermal history, and notch location; procedure qualification and production testing govern acceptance.</p>
           <p>
             <a class="btn btn-navy" href="contact.html?tool=haz">Request access</a>
           </p>
@@ -126,12 +126,12 @@
         <article class="tool-card" id="eca">
           <p class="tool-meta">Client application</p>
           <h2>ECA / FAD Tool</h2>
-          <p>A Level 2 fitness-for-service and engineering critical assessment tool using BS 7910 and API 579 Part 9.</p>
-          <p><strong>Project use:</strong> Review a failure assessment diagram (FAD), a probabilistic assessment, and a Level 3 tearing screen to support a documented evaluation of a flaw.</p>
+          <p>A fitness-for-service and engineering critical assessment tool for failure assessment diagram (FAD) evaluations using BS 7910 and API 579-1/ASME FFS-1 Part 9.</p>
+          <p><strong>Project use:</strong> Review a failure assessment diagram (FAD), a probabilistic assessment, and a preliminary ductile-tearing screen to support a documented evaluation of a flaw.</p>
           <p>A client dashboard for fracture and fitness-for-service work. Access is issued with the engagement.</p>
           <p><strong>Inputs evaluated:</strong> Flaw dimensions and location, component geometry, tensile properties, fracture toughness, and applied and residual stresses.</p>
-          <p><strong>Engineering output:</strong> A failure assessment diagram with the assessment points, a probabilistic result, and a Level 3 tearing screen.</p>
-          <p><strong>Limitations:</strong> The Level 3 tearing screen indicates whether a full tearing assessment is warranted. It is not a full Level 3 assessment.</p>
+          <p><strong>Engineering output:</strong> Failure assessment diagrams with evaluated flaw points, probabilistic results, and a preliminary ductile-tearing screen.</p>
+          <p><strong>Limitations:</strong> The ductile-tearing screen indicates whether a full ductile-tearing assessment is warranted; it does not replace a full tearing analysis. Probabilistic results are conditional on the assumed input distributions and assessment model.</p>
           <p>
             <a class="btn btn-navy" href="contact.html?tool=eca">Request access</a>
           </p>
@@ -140,11 +140,11 @@
         <article class="tool-card" id="co2">
           <p class="tool-meta">Client application</p>
           <h2>Dense-Phase CO<sub>2</sub> Pipeline Tool</h2>
-          <p>A tool for dense-phase CO<sub>2</sub> pipeline materials and integrity assessments using DNV-RP-F104 and incorporating a pre-commissioning MIC corrosion allowance.</p>
+          <p>A tool supporting materials selection and integrity assessments for dense-phase CO<sub>2</sub> pipelines.</p>
           <p><strong>Project use:</strong> Evaluate wall thickness and grade alongside fracture-control and decompression considerations for CCUS transport.</p>
           <p>A client desktop tool. Access is issued with the engagement.</p>
           <p><strong>Inputs evaluated:</strong> Pipe diameter, wall thickness, and grade; operating pressure and temperature; and CO<sub>2</sub> stream composition.</p>
-          <p><strong>Engineering output:</strong> Wall thickness and grade checks, fracture-control and decompression considerations, and a pre-commissioning MIC corrosion allowance.</p>
+          <p><strong>Engineering output:</strong> Wall thickness and grade checks, with fracture-control and decompression considerations.</p>
           <p><strong>Limitations:</strong> A design-stage tool. Final design follows the project code of record and project-specific toughness and test data.</p>
           <p>
             <a class="btn btn-navy" href="contact.html?tool=co2">Request access</a>
